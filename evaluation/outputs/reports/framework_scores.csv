@@ -1,0 +1,4 @@
+framework,mode,faithfulness,answer_relevancy,context_precision,context_recall,context_utilization,context_relevancy,groundedness,answer_relevance,context_relevance,correctness,latency_ms,contextual_precision,contextual_recall,hallucination,bias,toxicity
+ragas,fallback,0.7328,0.5065,1.0,0.8677,0.4624,0.261,,,,,,,,,,
+trulens,fallback,,,,,,,0.7328,0.5065,0.261,0.7547,0.33,,,,,
+deepeval,fallback,0.7328,0.5065,,,,,,,,,,1.0,0.8677,0.2672,0.0017,0.0

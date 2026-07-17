@@ -1,0 +1,7 @@
+strategy,avg_recall,avg_ndcg,avg_mrr,avg_coverage,avg_diversity,delta_recall,delta_ndcg,delta_mrr
+multiquery,1.0,0.9443,0.9273,1.0,0.0889,0.0,-0.0039,-0.0045
+stepback,0.5,0.4331,0.4167,0.5,0.0,-0.5,-0.5151,-0.5151
+decomposition,1.0,0.9409,0.9318,1.0,0.2795,0.0,-0.0073,0.0
+hyde,1.0,0.9482,0.9318,1.0,0.0,0.0,0.0,0.0
+rag_fusion,1.0,0.9443,0.9273,1.0,0.0838,0.0,-0.0039,-0.0045
+baseline,1.0,0.9482,0.9318,,,,,

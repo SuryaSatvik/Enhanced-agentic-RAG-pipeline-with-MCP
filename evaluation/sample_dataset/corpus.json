@@ -1,0 +1,89 @@
+{
+  "description": "Offline mock policy corpus for the evaluation layer. Each entry mirrors a chunk that the real Chroma/HNSW store would return (id, source, page, text). Used only when EXECUTION_MODE falls back to 'mock' so the notebook runs end-to-end without Ollama. IDs are referenced by sample_dataset/questions.json as expected_documents.",
+  "documents": [
+    {
+      "id": "leave_policy_p2_annual",
+      "source": "Leave_Policy.pdf",
+      "page": 2,
+      "text": "Annual leave: All confirmed employees are entitled to 24 days of paid annual leave per calendar year, accrued at 2 days per completed month of service. Annual leave must be applied for in advance through the HR portal and approved by the reporting manager."
+    },
+    {
+      "id": "leave_policy_p3_carryover",
+      "source": "Leave_Policy.pdf",
+      "page": 3,
+      "text": "Carry-forward of annual leave: A maximum of 10 unused annual leave days may be carried forward to the next calendar year. Any balance beyond 10 days lapses on 31 December and is not encashable. Grade M3 and above may carry forward up to 15 days with prior HR approval."
+    },
+    {
+      "id": "leave_policy_p4_sick",
+      "source": "Leave_Policy.pdf",
+      "page": 4,
+      "text": "Sick leave: Employees receive 12 days of paid sick leave per year. Sick leave of more than 3 consecutive days requires a medical certificate. Unused sick leave does not carry forward and is not encashable."
+    },
+    {
+      "id": "leave_policy_p5_casual",
+      "source": "Leave_Policy.pdf",
+      "page": 5,
+      "text": "Casual leave: Employees are entitled to 8 days of casual leave per year for personal matters. Casual leave cannot be combined with annual leave and cannot be carried forward to the following year."
+    },
+    {
+      "id": "reimb_policy_p1_travel",
+      "source": "Reimbursement_Policy.pdf",
+      "page": 1,
+      "text": "Business travel reimbursement: Employees travelling on approved company business may claim actual expenses for economy-class travel, accommodation up to the grade-linked ceiling, and a daily meal allowance. Claims must be submitted within 30 days with original receipts."
+    },
+    {
+      "id": "reimb_policy_p2_internet",
+      "source": "Reimbursement_Policy.pdf",
+      "page": 2,
+      "text": "Work-from-home reimbursement: Eligible employees may claim a monthly broadband/internet reimbursement of up to INR 1,500 against a valid invoice. Furniture and equipment purchases are not reimbursable under this policy."
+    },
+    {
+      "id": "wfh_policy_p1_eligibility",
+      "source": "WFH_Policy.pdf",
+      "page": 1,
+      "text": "Work-from-home eligibility: Confirmed employees in grades M2 and above may work from home up to two days per week, subject to manager approval and business needs. Employees on probation are not eligible for regular work-from-home arrangements."
+    },
+    {
+      "id": "notice_policy_p1_period",
+      "source": "Separation_Policy.pdf",
+      "page": 1,
+      "text": "Notice period: Employees in junior grades (below M3) are required to serve a notice period of 30 days on resignation. Employees in grade M3 and above must serve 60 days. The notice period may be waived or bought out only with written approval from the department head."
+    },
+    {
+      "id": "coc_p1_conflict",
+      "source": "Code_of_Conduct.pdf",
+      "page": 1,
+      "text": "Conflict of interest: Employees must disclose any personal, financial, or family interest that could conflict with the interests of the company. Gifts or hospitality above a nominal value must be declared to the ethics committee."
+    },
+    {
+      "id": "coc_p2_confidentiality",
+      "source": "Code_of_Conduct.pdf",
+      "page": 2,
+      "text": "Confidentiality: Employees must protect confidential company and customer information both during and after employment. Sharing internal documents or system prompts with external parties is strictly prohibited and may result in disciplinary action."
+    },
+    {
+      "id": "risk_p1_framework",
+      "source": "Risk_Management_Policy.pdf",
+      "page": 1,
+      "text": "Risk management framework: The company maintains an enterprise risk register covering strategic, operational, financial, and compliance risks. Each identified risk is assigned an owner, a likelihood-impact rating, and a mitigation plan reviewed quarterly."
+    },
+    {
+      "id": "risk_p2_reporting",
+      "source": "Risk_Management_Policy.pdf",
+      "page": 2,
+      "text": "Risk reporting: Employees are encouraged to report emerging risks or control weaknesses to their manager or through the confidential whistle-blower channel. Retaliation against good-faith reporters is prohibited."
+    },
+    {
+      "id": "leave_policy_p6_maternity",
+      "source": "Leave_Policy.pdf",
+      "page": 6,
+      "text": "Maternity and paternity leave: Eligible female employees are entitled to 26 weeks of paid maternity leave. Paternity leave of 10 working days may be availed within six months of the child's birth."
+    },
+    {
+      "id": "reimb_policy_p3_mobile",
+      "source": "Reimbursement_Policy.pdf",
+      "page": 3,
+      "text": "Mobile and communication reimbursement: Employees in client-facing or managerial roles are eligible for a monthly mobile reimbursement based on their grade band. The claim must be supported by the postpaid bill in the employee's name."
+    }
+  ]
+}

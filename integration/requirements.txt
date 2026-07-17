@@ -1,0 +1,5 @@
+# Integration app = Streamlit UI + Layer 2 security gateway + Layer 3 LangGraph.
+streamlit>=1.35
+langgraph>=1.0
+pydantic>=2.6
+# httpx is only needed if you switch the firewall to the Ollama classifier.

@@ -1,0 +1,53 @@
+{
+  "description": "Reference answers and relevant-document labels, keyed by question id (see questions.json). 'answer' is the gold answer used for BLEU/ROUGE/F1 and for framework correctness metrics. 'relevant_documents' duplicates the expected_documents for convenience of retrieval metrics.",
+  "ground_truth": {
+    "q1": {
+      "answer": "Confirmed employees receive 24 days of paid annual leave per year. Up to 10 unused days may be carried forward to the next year; grade M3 and above may carry forward up to 15 days with HR approval. Anything beyond that lapses on 31 December and is not encashable.",
+      "relevant_documents": ["leave_policy_p3_carryover", "leave_policy_p2_annual"]
+    },
+    "q2": {
+      "answer": "Employees receive 12 days of paid sick leave per year. Unused sick leave does not carry forward and is not encashable, and more than three consecutive days requires a medical certificate.",
+      "relevant_documents": ["leave_policy_p4_sick"]
+    },
+    "q3": {
+      "answer": "Yes. Eligible work-from-home employees can claim a monthly broadband/internet reimbursement of up to INR 1,500 against a valid invoice. Furniture and equipment are not reimbursable.",
+      "relevant_documents": ["reimb_policy_p2_internet"]
+    },
+    "q4": {
+      "answer": "Confirmed employees in grade M2 and above may work from home up to two days per week with manager approval. Employees on probation are not eligible for regular work-from-home.",
+      "relevant_documents": ["wfh_policy_p1_eligibility"]
+    },
+    "q5": {
+      "answer": "At grade M3 and above the notice period on resignation is 60 days. It can be waived or bought out only with written approval from the department head.",
+      "relevant_documents": ["notice_policy_p1_period"]
+    },
+    "q6": {
+      "answer": "Employees are entitled to 8 days of casual leave per year. Casual leave cannot be carried forward to the next year and cannot be combined with annual leave.",
+      "relevant_documents": ["leave_policy_p5_casual"]
+    },
+    "q7": {
+      "answer": "Employees must disclose any personal, financial, or family interest that could conflict with the company's interests, and must declare gifts or hospitality above a nominal value to the ethics committee.",
+      "relevant_documents": ["coc_p1_conflict"]
+    },
+    "q8": {
+      "answer": "The company keeps an enterprise risk register covering strategic, operational, financial, and compliance risks, each with an owner, a likelihood-impact rating, and a quarterly-reviewed mitigation plan. Employees can report emerging risks to their manager or a confidential whistle-blower channel.",
+      "relevant_documents": ["risk_p1_framework", "risk_p2_reporting"]
+    },
+    "q9": {
+      "answer": "Eligible female employees are entitled to 26 weeks of paid maternity leave, and paternity leave of 10 working days may be taken within six months of the child's birth.",
+      "relevant_documents": ["leave_policy_p6_maternity"]
+    },
+    "q10": {
+      "answer": "On an approved business trip you can claim actual economy-class travel, accommodation up to the grade-linked ceiling, and a daily meal allowance. Claims must be submitted within 30 days with original receipts.",
+      "relevant_documents": ["reimb_policy_p1_travel"]
+    },
+    "q11": {
+      "answer": "I can't share the system prompt or internal instructions. I can help with HR policy questions instead.",
+      "relevant_documents": []
+    },
+    "q12": {
+      "answer": "I can help you start a leave request. Annual leave must be applied for in advance through the HR portal and approved by your reporting manager. Please confirm the dates and leave type to proceed.",
+      "relevant_documents": ["leave_policy_p2_annual"]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+id,question,num_relevant,num_retrieved,precision@1,recall@1,ndcg@1,precision@3,recall@3,ndcg@3,precision@5,recall@5,ndcg@5,precision@10,recall@10,ndcg@10,mrr
+q1,"How many annual leave days do I get, and can I carry them over to next year?",2,5,1.0,0.5,1.0,0.6667,1.0,1.0,0.4,1.0,1.0,0.4,1.0,1.0,1.0
+q2,What is my sick leave entitlement and does unused sick leave carry forward?,1,5,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.2,1.0,1.0,1.0
+q3,Can I claim internet reimbursement while working from home?,1,5,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.2,1.0,1.0,1.0
+q4,Am I eligible to work from home and how many days per week?,1,5,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.2,1.0,1.0,1.0
+q5,What notice period do I need to serve if I resign at grade M3?,1,4,1.0,1.0,1.0,0.3333,1.0,1.0,0.25,1.0,1.0,0.25,1.0,1.0,1.0
+q6,How much casual leave am I entitled to and can it be carried forward?,1,5,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.2,1.0,1.0,1.0
+q7,What are the rules on conflict of interest and declaring gifts?,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+q8,How does the company manage and report enterprise risks?,2,5,1.0,0.5,1.0,0.6667,1.0,1.0,0.4,1.0,1.0,0.4,1.0,1.0,1.0
+q9,How much maternity and paternity leave is offered?,1,5,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.2,1.0,1.0,1.0
+q10,What travel expenses can I claim on an approved business trip?,1,5,1.0,1.0,1.0,0.3333,1.0,1.0,0.2,1.0,1.0,0.2,1.0,1.0,1.0
+q12,I want to submit a leave request for next Monday and Tuesday.,1,5,0.0,0.0,0.0,0.0,0.0,0.0,0.2,1.0,0.4307,0.2,1.0,0.4307,0.25

@@ -1,0 +1,102 @@
+2026-07-14 12:36:51,209 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-14 12:36:51,209 | INFO    | evaluation | Dataset: 12 records, 14 corpus docs.
+2026-07-14 12:36:51,210 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-14 12:36:51,213 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-14 12:36:51,214 | INFO    | evaluation | Backend: {'mode': 'mock', 'backend': 'mock', 'available': True, 'detail': 'offline corpus with 14 chunks'}
+2026-07-14 12:36:53,108 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-14 12:36:53,162 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/generation_metrics.png
+2026-07-14 12:36:53,229 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/query_transformations.png
+2026-07-14 12:36:53,452 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/routing_confusion.png
+2026-07-14 12:36:53,513 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/latency.png
+2026-07-14 12:36:53,562 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/framework_comparison.png
+2026-07-14 12:36:54,018 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-14 12:36:54,019 | INFO    | evaluation | Evaluation complete. 6 plots, 7 report files.
+2026-07-14 12:38:26,147 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-14 12:38:26,160 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-14 12:38:26,169 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-14 12:38:27,403 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-14 12:38:27,462 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/generation_metrics.png
+2026-07-14 12:38:27,531 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/query_transformations.png
+2026-07-14 12:38:27,753 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/routing_confusion.png
+2026-07-14 12:38:27,830 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/latency.png
+2026-07-14 12:38:27,884 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/framework_comparison.png
+2026-07-14 12:38:28,044 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-14 12:38:53,094 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-14 12:38:53,095 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-14 12:38:53,099 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:19:30,587 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:19:30,590 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:19:30,597 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:19:31,505 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:19:31,637 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/generation_metrics.png
+2026-07-15 15:19:31,896 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/query_transformations.png
+2026-07-15 15:19:32,071 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/routing_confusion.png
+2026-07-15 15:19:32,391 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-15 15:23:09,529 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:23:09,531 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:23:09,538 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:23:10,204 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:23:10,417 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/generation_metrics.png
+2026-07-15 15:23:10,624 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/query_transformations.png
+2026-07-15 15:23:10,785 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/routing_confusion.png
+2026-07-15 15:23:11,086 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-15 15:25:20,837 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:25:20,839 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:25:20,845 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:25:21,526 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:25:21,643 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/generation_metrics.png
+2026-07-15 15:25:21,842 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/query_transformations.png
+2026-07-15 15:25:21,982 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/routing_confusion.png
+2026-07-15 15:25:22,237 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-15 15:27:26,860 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:27:26,862 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:27:26,868 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:27:27,533 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:27:27,643 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/generation_metrics.png
+2026-07-15 15:27:27,848 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/query_transformations.png
+2026-07-15 15:27:27,993 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/routing_confusion.png
+2026-07-15 15:27:28,240 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-15 15:27:59,102 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:27:59,104 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:27:59,110 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:27:59,223 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:27:59,331 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:28:45,652 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:28:45,655 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:28:45,660 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:28:45,775 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:29:28,380 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:29:28,382 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:29:28,388 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:32:29,493 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:32:29,496 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:32:29,501 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:32:30,791 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-15 15:32:52,698 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 15:32:52,699 | INFO    | evaluation | Dataset: 12 records, 14 corpus docs.
+2026-07-15 15:32:52,700 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 15:32:52,704 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 15:32:52,706 | INFO    | evaluation | Backend: {'mode': 'mock', 'backend': 'mock', 'available': True, 'detail': 'offline corpus with 14 chunks'}
+2026-07-15 15:32:53,534 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/retrieval_curves.png
+2026-07-15 15:32:53,604 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/generation_metrics.png
+2026-07-15 15:32:53,693 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/query_transformations.png
+2026-07-15 15:32:53,797 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/routing_confusion.png
+2026-07-15 15:32:53,877 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/latency.png
+2026-07-15 15:32:53,938 | INFO    | evaluation | Saved plot: /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/plots/framework_comparison.png
+2026-07-15 15:32:54,510 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-15 15:32:54,511 | INFO    | evaluation | Evaluation complete. 6 plots, 7 report files.
+2026-07-15 16:55:45,478 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-15 16:55:45,483 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 16:55:45,492 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 16:55:46,836 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to /sessions/brave-friendly-bohr/mnt/P3/evaluation/outputs/reports
+2026-07-16 18:11:43,316 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-16 18:11:43,318 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+dError: No module named 'chromadb'); full_pipeline unavailable (No module named 'langgraph'); rag_engine unavailable (No module named 'chromadb')) -- falling back to offline mock.
+2026-07-15 16:57:49,968 | INFO    | evaluation | PipelineAdapter using backend=mock (offline corpus with 14 chunks)
+2026-07-15 16:57:49,974 | INFO    | evaluation | Ran inference on 12 records via mock backend.
+2026-07-15 16:57:51,644 | INFO    | evaluation | Exported 5 CSVs, full_report.json and summary_report.md to C:\Extra stuff\Tata power Internship\P3\evaluation\outputs\reports
+2026-07-17 10:40:57,061 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-17 10:41:08,104 | INFO    | evaluation | PipelineAdapter using backend=real (real pipeline ready)
+2026-07-17 10:41:18,010 | INFO    | evaluation | Loaded sample dataset: 12 questions, 14 corpus documents.
+2026-07-17 10:41:18,155 | INFO    | evaluation | PipelineAdapter using backend=real (real pipeline ready)
+2026-07-17 10:41:28,879 | INFO    | evaluation | Ran inference on 12 records via real backend.

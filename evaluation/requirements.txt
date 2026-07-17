@@ -1,0 +1,31 @@
+# Evaluation layer dependencies.
+#
+# The CORE evaluation (retrieval / generation / query-transformation / routing
+# metrics, plots and reports) runs on just numpy + matplotlib + pandas -- every
+# metric has a pure-Python fallback. The remaining packages unlock higher-
+# fidelity scoring but are OPTIONAL: each evaluator degrades gracefully if its
+# framework (or a judge LLM) is missing.
+
+# ---- Core (recommended) ----
+matplotlib>=3.7
+pandas>=2.0
+numpy>=1.24
+
+# ---- UI dashboard (evaluation/eval_ui.py) ----
+streamlit>=1.35        # run with: streamlit run evaluation/eval_ui.py
+
+# ---- Optional: better generation metrics ----
+# sacrebleu>=2.3          # nicer BLEU; falls back to a built-in BLEU-4 otherwise
+# rouge-score>=0.1.2      # nicer ROUGE; falls back to a built-in ROUGE otherwise
+
+# ---- Optional: end-to-end frameworks (need a judge LLM/embeddings) ----
+# ragas>=0.1.0
+# datasets>=2.14          # required by ragas
+# trulens-eval>=0.20
+# deepeval>=0.21
+
+# ---- Optional: real backend (already used by the main project) ----
+# The evaluation reuses the project's own stack when EXECUTION_MODE != "mock":
+# chromadb, langchain, langchain-community, langchain-ollama, pypdf
+# (see the project-root requirements.txt). Ollama must be running with the
+# 'nomic-embed-text' and 'llama3.2' models pulled.
